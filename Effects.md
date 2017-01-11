@@ -1,5 +1,5 @@
 * **00xy**
-    Arpreggio
+    * Arpreggio
 * **01xx**
     Portamento up
 * **02xx**
