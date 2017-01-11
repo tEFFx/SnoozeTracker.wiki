@@ -10,5 +10,5 @@
 * **10xx** Delay note _xx_ frames
 * **20xy** Noise mode
     * _x_ = Noise feedback, _y_ = Chn3 pitch
-* **FFxx** Memory write
+* **FFxx** Chip register write
     
